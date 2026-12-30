@@ -9,4 +9,4 @@ Tatlı 400
 Türlü 200
 Ayran 70
 Kola 110
-Kola Zero 0
+KolaZero 0

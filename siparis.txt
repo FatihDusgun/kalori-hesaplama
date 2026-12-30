@@ -4,4 +4,4 @@ Kola 1
 Makarna 1.5
 Ayran 1
 Pilav 0.5
-Kola Zero 1
+KolaZero 1
